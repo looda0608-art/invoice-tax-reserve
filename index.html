@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Invoice Generator + Quarterly Tax Reserve (1040-ES) — No Sign-Up, No Watermark (2026–2027)</title>
+<meta name="description" content="Free browser-only invoice generator: no sign-up, no watermark, no limits. Print or save a clean PDF invoice, keep an invoice history in your browser, share a link — and see the federal income tax + self-employment tax to set aside from each invoice, with 1040-ES deadlines and the 2026–2027 1099-NEC threshold ($2,000 / $2,100).">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://looda0608-art.github.io/invoice-tax-reserve/">
+<meta name="theme-color" content="#070d17">
+<meta name="author" content="Invoice + Tax Reserve">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Invoice Generator + Quarterly Tax Reserve">
+<meta property="og:title" content="Free Invoice Generator + Quarterly Tax Reserve (1040-ES) — 2026–2027">
+<meta property="og:description" content="No sign-up, no watermark, no limits. Make a printable invoice in the browser and see the exact federal income tax + self-employment tax to set aside for it — with 1040-ES due dates.">
+<meta property="og:url" content="https://looda0608-art.github.io/invoice-tax-reserve/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://looda0608-art.github.io/invoice-tax-reserve/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Free Invoice Generator + Quarterly Tax Reserve — make a printable invoice and see the tax to set aside">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://looda0608-art.github.io/invoice-tax-reserve/og.png">
+<meta name="twitter:title" content="Free Invoice Generator + Quarterly Tax Reserve (2026–2027)">
+<meta name="twitter:description" content="Print-ready invoice in your browser — no sign-up, no watermark — with the federal income tax + SE tax to set aside and 1040-ES deadlines.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070d17'/%3E%3Ctext x='16' y='23' font-size='16' font-weight='700' text-anchor='middle' fill='%234fd1c5' font-family='Arial,sans-serif'%3E%E2%82%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=20261216192918">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://looda0608-art.github.io/invoice-tax-reserve/#app",
+      "name": "Free Invoice Generator + Quarterly Tax Reserve (2026–2027)",
+      "url": "https://looda0608-art.github.io/invoice-tax-reserve/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "description": "A free, no-sign-up, no-watermark invoice generator that runs entirely in the browser: editable printable invoice, browser-local invoice history, shareable link, PNG summary card — plus a live tax reserve panel that computes the federal income tax and self-employment tax to set aside from each invoice (15.3% SE tax on 92.35% of net earnings, Social Security wage base $184,500 in 2026 / $192,300 in 2027, 2026–2027 brackets, simplified QBI deduction) and maps the invoice to its 1040-ES estimated tax due date.",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "Free printable / PDF invoice with no watermark, no sign-up and no invoice-count limit",
+        "Invoice history saved in browser localStorage (load, mark paid, delete)",
+        "Shareable invoice link encoded in the URL — nothing stored on a server",
+        "Per-invoice tax reserve: federal income tax + self-employment tax (12.4% + 2.9% + 0.9%) with half-SE-tax and simplified QBI deduction",
+        "1040-ES deadlines for 2026 and 2027 mapped to the invoice's payment period",
+        "1099-NEC reporting threshold $2,000 (2026) / $2,100 (2027)",
+        "PNG tax reserve card download and copy-summary"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Web tools", "item": "https://looda0608-art.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Free Invoice Generator + Quarterly Tax Reserve", "item": "https://looda0608-art.github.io/invoice-tax-reserve/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this invoice generator really free — no sign-up, no watermark, no limits?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The generator runs entirely in your browser. There is no account, no email, no watermark, no invoice-count limit and no upload — your invoice text never leaves your device. Saved invoices are kept in this browser's localStorage, and Print / Save PDF uses your browser's own print-to-PDF." }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the quarterly tax reserve for an invoice calculated?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is the extra federal tax this invoice causes. The tool compares your total federal tax with and without the invoice's net profit (subtotal excluding any sales tax collected, minus business expenses you enter), given your other income. It includes federal income tax under the 2026 or 2027 brackets and standard deduction, self-employment tax (12.4% Social Security up to the wage base left after W-2 wages, 2.9% Medicare, and 0.9% Additional Medicare over $200,000 single / $250,000 married filing jointly), the deduction for one-half of SE tax and a simplified 20% QBI deduction." }
+        },
+        {
+          "@type": "Question",
+          "name": "When are 2026 and 2027 estimated tax (1040-ES) payments due?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For the 2026 tax year: April 15, June 15 and September 15, 2026, and January 15, 2027. For 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day). Each payment covers the period in which the income was earned: January 1–March 31 → April 15; April 1–May 31 → June 15; June 1–August 31 → September 15; September 1–December 31 → January 15 of the next year. The fourth payment can be skipped if you file the return by January 31 and pay the balance." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 1099-NEC reporting threshold for 2026 and 2027?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The One Big Beautiful Bill Act raised the Form 1099-NEC and 1099-MISC reporting threshold from $600 to $2,000 for payments made in 2026, adjusted for inflation after that. For payments made in 2027 the threshold is $2,100. A client that pays you at least that much during the year must issue a Form 1099-NEC — but all your business income is taxable whether or not a 1099 arrives." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the self-employment tax rate and Social Security wage base for 2026 and 2027?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Self-employment tax is 15.3% — 12.4% Social Security plus 2.9% Medicare — applied to 92.35% of net earnings from self-employment; you owe none if net earnings are under $400. The Social Security part applies only up to the wage base: $184,500 for 2026 and $192,300 for 2027, reduced by wages already subject to Social Security tax. An Additional Medicare Tax of 0.9% applies above $200,000 single / $250,000 married filing jointly." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I avoid the IRS underpayment penalty on estimated taxes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You avoid the penalty if the tax you owe after withholding is under $1,000, or if your withholding and timely estimated tax payments are at least the smaller of 90% of this year's tax or 100% of last year's tax — 110% of last year's tax if last year's adjusted gross income was over $150,000 ($75,000 if married filing separately). If income is uneven during the year, use the annualized income installment method (Schedule AI) to lower an early installment." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send the invoice to a client without an account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Copy share link encodes the entire invoice into the page URL itself. Anyone who opens the link sees the same invoice, and the shared page pre-fills the form. Because the invoice data lives in the link, the link is accessible to anyone who has the URL — share it only with your client. Nothing is stored on any server." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the tax reserve a substitute for a tax professional?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The reserve is an educational estimate of federal income tax and self-employment tax caused by one invoice. State tax, local tax, credits, deductions other than the standard deduction, retirement contributions, self-employed health insurance, and the wage/UBIA and SSTB limits that apply to the QBI deduction above the Form 8995 threshold are not modeled. Confirm larger decisions with a qualified tax professional." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T49T0RE5WC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T49T0RE5WC');
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">₿ Invoice + Tax Reserve</a>
+    <nav>
+      <a href="#app">Invoice</a>
+      <a href="#how">How it works</a>
+      <a href="#rules">2026–2027 rates</a>
+      <a href="#faq">FAQ</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">No sign-up · No watermark · 100% in your browser · 1040-ES tax reserve built in</p>
+    <h1>Free <span class="hl">invoice generator</span> that tells you what to set aside for taxes</h1>
+    <p class="lede">Type an invoice and print or save it as a clean PDF — no account, no watermark, no invoice limit, <code>localStorage</code> history included. The live panel next to it works out the <strong>federal income tax + self-employment tax</strong> this invoice causes, and which <strong>1040-ES quarterly deadline</strong> that money belongs to. Most invoice tools charge for a watermark-free PDF and leave the tax math to you — QuickBooks Self-Employed closed that gap for many freelancers, so this does both.</p>
+    <div class="hero-meta">
+      <span>✓ Printable / PDF invoice · no watermark</span>
+      <span>✓ Local history · share link · PNG summary card</span>
+      <span>✓ SE tax 15.3% × 92.35% · SS base $184,500 (2026) / $192,300 (2027)</span>
+      <span>✓ 1040-ES dates · 1099-NEC $2,000 (2026) / $2,100 (2027)</span>
+    </div>
+  </section>
+
+  <section id="app" class="inv-layout" aria-label="Invoice generator and tax reserve">
+
+    <div class="inv-col">
+      <div class="controls no-print">
+        <button id="saveBtn" class="btn primary" type="button">Save invoice</button>
+        <button id="newBtn" class="btn" type="button">New invoice</button>
+        <button id="printBtn" class="btn" type="button">Print / Save PDF</button>
+        <button id="copyBtn" class="btn" type="button">Copy summary</button>
+        <button id="linkBtn" class="btn" type="button">Copy share link</button>
+        <button id="pngBtn" class="btn" type="button">Download PNG card</button>
+        <span id="copyMsg" class="copymsg" aria-live="polite"></span>
+      </div>
+
+      <div id="invoiceSheet" class="sheet" aria-label="Invoice">
+        <div class="sheet-head">
+          <div class="from-block">
+            <label for="fromName">From</label>
+            <input id="fromName" class="from-name" type="text" value="Your Studio LLC" aria-label="Your business name" autocomplete="organization">
+            <input id="fromEmail" class="from-email" type="email" value="hello@yourstudio.com" aria-label="Your email" autocomplete="email">
+            <input id="fromPhone" class="from-phone" type="text" value="" placeholder="Phone (optional)" aria-label="Your phone">
+            <textarea id="fromAddr" class="from-addr" rows="3" aria-label="Your address">123 Main St
+Austin, TX 78701</textarea>
+          </div>
+          <div class="inv-meta">
+            <div class="inv-title">INVOICE <span id="statusBadge" class="inv-badge">DRAFT</span></div>
+            <div class="inv-no-row">
+              <label for="invNo">Invoice #</label>
+              <input id="invNo" type="text" value="INV-2026-0001" aria-label="Invoice number">
+            </div>
+            <div class="inv-dates">
+              <div>
+                <label for="issueDate">Issue date</label>
+                <input id="issueDate" type="date" value="2026-12-16" aria-label="Issue date">
+              </div>
+              <div>
+                <label for="dueDate">Due date</label>
+                <input id="dueDate" type="date" value="2026-12-30" aria-label="Due date">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bill-block">
+          <label for="toName">Bill to</label>
+          <input id="toName" class="bill-name" type="text" value="Acme Studio LLC" aria-label="Client name" autocomplete="off">
+          <input id="toEmail" class="bill-email" type="email" value="ap@acmestudio.com" aria-label="Client email" autocomplete="off">
+          <textarea id="toAddr" class="bill-addr" rows="3" aria-label="Client address">500 Market St
+San Francisco, CA 94105</textarea>
+        </div>
+
+        <div class="items-head">
+          <span>Description</span><span>Qty</span><span>Rate</span><span>Amount</span><span></span>
+        </div>
+        <div id="itemRows"></div>
+        <button id="addItemBtn" class="add-item no-print" type="button">+ Add line item</button>
+
+        <div class="sheet-foot">
+          <div class="foot-notes">
+            <label for="notes">Notes</label>
+            <textarea id="notes" rows="2" aria-label="Invoice notes">Thank you for your business!</textarea>
+            <label for="terms" style="margin-top:8px">Payment terms</label>
+            <textarea id="terms" rows="2" aria-label="Payment terms">Payment due within 14 days by bank transfer or card.</textarea>
+          </div>
+          <div class="totals">
+            <div class="trow"><span>Subtotal</span><b id="subTotal">$2,000.00</b></div>
+            <div class="trow tax-line">
+              <span>Sales tax <input id="taxRate" class="tax-rate" type="number" min="0" max="30" step="0.1" value="0" aria-label="Sales tax rate percent"> %</span>
+              <b id="taxAmount">$0.00</b>
+            </div>
+            <div class="trow grand"><span>Total due</span><b id="totalDue">$2,000.00</b></div>
+            <p class="pay-note">Sales tax collected (if any) is not income and is left out of the tax reserve.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="savedCard" class="card savedCard no-print">
+        <h3>Saved invoices <span class="dim small">(this browser only)</span></h3>
+        <div id="savedSum" class="saved-sum"></div>
+        <div id="savedList"></div>
+      </div>
+    </div>
+
+    <aside class="taxPanel no-print" aria-label="Tax reserve for this invoice">
+      <div class="tp-card">
+        <h3>Tax reserve for this invoice <span class="dim">updates live</span></h3>
+        <div id="reserveBig" class="reserve-big">$457.64</div>
+        <div id="reserveRate" class="reserve-sub">22.9% of the invoice — set this aside now</div>
+        <div class="reserve-inline">
+          <div class="ri"><div class="k">Invoice income</div><div class="v" id="invoiceIncomeVal">$2,000.00</div></div>
+          <div class="ri"><div class="k">Net profit used</div><div class="v" id="invoiceNetVal">$2,000.00</div></div>
+        </div>
+        <div class="breakdown" id="breakdownBody"></div>
+        <div id="baselineNote" class="info"></div>
+      </div>
+
+      <div class="tp-card">
+        <h3>Your tax assumptions</h3>
+        <div class="tp-inputs">
+          <div class="field">
+            <label for="taxYear">Tax year</label>
+            <select id="taxYear" class="app-input">
+              <option value="2026">2026</option>
+              <option value="2027">2027</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="taxStatus">Filing status</label>
+            <select id="taxStatus" class="app-input">
+              <option value="Single">Single</option>
+              <option value="MFJ">Married filing jointly</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="wages">W-2 wages this year</label>
+            <div class="money"><span>$</span><input id="wages" type="number" min="0" step="1000" value="60000" inputmode="numeric"></div>
+          </div>
+          <div class="field">
+            <label for="otherBizProfit">Other business profit <span class="dim">(optional)</span></label>
+            <div class="money"><span>$</span><input id="otherBizProfit" type="number" min="0" step="1000" value="0" inputmode="numeric"></div>
+          </div>
+          <div class="field tp-full">
+            <label for="expenses">Business expenses for this invoice</label>
+            <div class="money"><span>$</span><input id="expenses" type="number" min="0" step="50" value="0" inputmode="numeric"></div>
+          </div>
+        </div>
+        <p class="hint">W-2 wages use up the Social Security wage base first and raise your income-tax bracket; enter 0 if this is your only income. Assumes the standard deduction, no other deductions or credits.</p>
+      </div>
+
+      <div class="tp-card">
+        <h3>1040-ES deadline for this invoice</h3>
+        <div id="deadlineBox" class="deadline">
+          <div class="dl-k" id="deadlinePeriod">Q4 2026 · Sep 1 – Dec 31</div>
+          <div class="dl-big" id="deadlineDue">Due Jan 15, 2027</div>
+          <div class="dl-sub" id="deadlineDays">30 days from today</div>
+        </div>
+        <div class="tablewrap" style="margin-top:10px">
+          <table class="tbl" id="esTable">
+            <thead><tr><th>1040-ES installment</th><th>Due date</th></tr></thead>
+            <tbody id="esBody"></tbody>
+          </table>
+        </div>
+        <p class="footnote">Income earned in a period is due by that period's 1040-ES date. The Jan 15 payment can be skipped if you file by Jan 31 and pay the balance.</p>
+      </div>
+
+      <div class="tp-card">
+        <h3>Notes &amp; warnings</h3>
+        <div id="t1099Note" class="info"></div>
+        <div id="qbiWarn" class="alert hidden"></div>
+        <p class="footnote">Federal only. State tax, local tax, credits, retirement contributions, self-employed health insurance and itemized deductions are not modeled. Simplified QBI: 20% of business income, limited to 20% of taxable income (minimum $400 in 2026 / $415 in 2027 for active QBI of $1,000 / $1,030+); above the Form 8995 threshold ($201,750 single / $403,500 MFJ in 2026; $208,300 / $416,600 in 2027) SSTB and wage/UBIA limits are not modeled. Estimate only — not tax advice.</p>
+      </div>
+    </aside>
+  </section>
+
+  <section id="how" class="card infoSec">
+    <h2>How the invoice + tax reserve works</h2>
+    <ol class="steps">
+      <li><strong>Write the invoice.</strong> Edit any field in the white sheet — your business details, the client, invoice number, dates and line items. Quantities × rates, the subtotal, optional sales tax and the total update as you type. Click <strong>Print / Save PDF</strong> to get a clean letter-size invoice with no app chrome, watermark or ads; in the print dialog choose “Save as PDF”.</li>
+      <li><strong>Save and share.</strong> <strong>Save invoice</strong> keeps a copy in this browser's <code>localStorage</code> (load, mark paid, delete — no account, no server). <strong>Copy share link</strong> packs the invoice into the page URL itself, so a client can open it without signing in; anyone with the link can see the invoice, so share it only with your client.</li>
+      <li><strong>See the tax caused by this invoice.</strong> The right-hand panel subtracts business expenses from the invoice subtotal (sales tax collected is excluded — it isn't your income) and computes total federal tax <em>with</em> versus <em>without</em> that profit, given your W-2 wages and other business profit. The difference is the reserve: federal income tax at the 2026 or 2027 brackets + standard deduction, plus self-employment tax — 12.4% Social Security up to the wage base left after W-2 wages, 2.9% Medicare on all 92.35%-adjusted net earnings, and 0.9% Additional Medicare over $200,000 single / $250,000 MFJ — reduced by the half-SE-tax deduction and a simplified 20% QBI deduction.</li>
+      <li><strong>Send it to the right 1040-ES quarter.</strong> The invoice date picks the estimated-tax payment period: Jan 1–Mar 31 → Apr 15; Apr 1–May 31 → Jun 15; Jun 1–Aug 31 → Sep 15; Sep 1–Dec 31 → Jan 15 of the next year (Jan 18, 2028 for 2027 Q4 because Jan 15 is a Saturday and Jan 17 is MLK Day). For 2026 the dates are Apr 15, Jun 15, Sep 15, 2026 and Jan 15, 2027.</li>
+    </ol>
+    <h3>Assumptions &amp; limits</h3>
+    <ul class="limits">
+      <li>Federal only: no state or local income tax, no sales-tax remittance, no credits (child tax credit, EITC…), no itemized deductions, no retirement-plan or HSA contributions, no self-employed health insurance deduction.</li>
+      <li>Assumes the invoice subtotal (before sales tax) is ordinary business income of a sole proprietor / single-member LLC filing Schedule C, and that you materially participate in the business (active QBI). The invoice's business expense is capped at the invoice income.</li>
+      <li>QBI deduction is simplified: 20% of (net profit − half SE tax), capped at 20% of taxable income before QBI, with the OBBBA minimum deduction ($400 in 2026 for active QBI ≥ $1,000; $415 in 2027 for ≥ $1,030). Above the Form 8995 threshold the real §199A wage/UBIA limitation and SSTB phase-out apply and are not modeled — the panel warns you.</li>
+      <li>Self-employment tax assumes all W-2 wages you enter are Social Security wages. The Additional Medicare Tax uses the Schedule SE line 6 amount (92.35% of net earnings) plus wages over the filing-status threshold.</li>
+      <li>The reserve is the marginal tax this invoice causes given the income you enter. If your actual annual income or expenses differ, the reserve changes — update the inputs or pay the safe-harbor amount.</li>
+      <li>Saved invoices live in this browser and are lost if you clear site data. Share links contain the invoice text — treat them as private.</li>
+      <li>Educational estimate only; not tax, legal or accounting advice. Confirm significant amounts with a qualified tax professional.</li>
+    </ul>
+  </section>
+
+  <section id="rules" class="card infoSec">
+    <h2>2026–2027 rates used in the tax reserve panel</h2>
+    <div class="tablewrap">
+      <table class="tbl">
+        <thead><tr><th>Item</th><th>2026</th><th>2027</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Self-employment tax (Social Security + Medicare)</td><td colspan="2">15.3% = 12.4% + 2.9% on 92.35% of net earnings; no SE tax under $400 of net earnings</td><td>IRS Schedule SE; Topic 554</td></tr>
+          <tr><td>Social Security wage base (combined W-2 wages + SE earnings)</td><td>$184,500</td><td>$192,300</td><td>2026 Schedule SE line 7; SSA (Oct. 14, 2026); 91 FR 67380</td></tr>
+          <tr><td>Additional Medicare Tax (0.9%)</td><td colspan="2">Over $200,000 single / $250,000 married filing jointly ($125,000 MFS) of wages + SE income</td><td>IRC §1401(b)(2); Form 8959</td></tr>
+          <tr><td>Deduction for one-half of SE tax</td><td colspan="2">50% of SE tax, above the line</td><td>Schedule SE line 13 → Schedule 1 line 15</td></tr>
+          <tr><td>Standard deduction — Single / MFJ</td><td>$16,100 / $32,200</td><td>$16,600 / $33,200</td><td>Rev. Proc. 2025-32 §4.14; 2026-35 §3.15</td></tr>
+          <tr><td>QBI deduction (§199A)</td><td>20% QBI (20% of taxable income limit); min $400 if active QBI ≥ $1,000; Form 8995 threshold $201,750 / $403,500</td><td>20%; min $415 if active QBI ≥ $1,030; threshold $208,300 / $416,600</td><td>Rev. Proc. 2025-32 §4.12, §4.26; 2026-35 §3.28; Form 8995 (2026)</td></tr>
+          <tr><td>Form 1099-NEC / 1099-MISC reporting threshold</td><td>$2,000</td><td>$2,100 (inflation-adjusted)</td><td>OBBBA §70433; Instructions for 1099-MISC/NEC (12/2026); 2027 draft Pub. 1099</td></tr>
+          <tr><td>Form 1040-ES due dates</td><td>Apr 15 · Jun 15 · Sep 15, 2026 · Jan 15, 2027</td><td>Apr 15 · Jun 15 · Sep 15, 2027 · Jan 18, 2028</td><td>2026 Form 1040-ES; IRC §6654(c)(2); Pub. 509 (2027)</td></tr>
+          <tr><td>Estimated tax safe harbor</td><td colspan="2">Owe under $1,000, or pay the smaller of 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI &gt; $150,000; $75,000 MFS)</td><td>IRC §6654(d); IRS estimated tax FAQ</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq" class="faq card infoSec">
+    <h2>Frequently asked questions</h2>
+    <details open>
+      <summary>Is this invoice generator really free — no sign-up, no watermark, no limits?</summary>
+      <p>Yes. The generator runs entirely in your browser. There is no account, no email, no watermark, no invoice-count limit and no upload — your invoice text never leaves your device. Saved invoices stay in this browser's <code>localStorage</code>, and <strong>Print / Save PDF</strong> uses your browser's own print-to-PDF.</p>
+    </details>
+    <details>
+      <summary>How is the quarterly tax reserve for an invoice calculated?</summary>
+      <p>It is the extra federal tax this invoice causes. The panel compares your total federal tax <em>with</em> and <em>without</em> the invoice's net profit (subtotal excluding sales tax collected, minus business expenses you enter), given your other income. It includes federal income tax under the 2026 or 2027 brackets and standard deduction, self-employment tax (12.4% Social Security up to the wage base left after W-2 wages, 2.9% Medicare, 0.9% Additional Medicare over $200,000 single / $250,000 MFJ), the half-SE-tax deduction and a simplified 20% QBI deduction.</p>
+    </details>
+    <details>
+      <summary>When are 2026 and 2027 estimated tax (1040-ES) payments due?</summary>
+      <p>For the 2026 tax year: <strong>April 15, June 15 and September 15, 2026, and January 15, 2027</strong>. For 2027: <strong>April 15, June 15 and September 15, 2027, and January 18, 2028</strong> (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day). Each payment covers the period in which the income was earned: Jan 1–Mar 31 → Apr 15; Apr 1–May 31 → Jun 15; Jun 1–Aug 31 → Sep 15; Sep 1–Dec 31 → Jan 15 of the next year. You can skip the January payment if you file the return by January 31 and pay the balance.</p>
+    </details>
+    <details>
+      <summary>What is the 1099-NEC reporting threshold for 2026 and 2027?</summary>
+      <p>The One Big Beautiful Bill Act raised the Form 1099-NEC and 1099-MISC reporting threshold from $600 to <strong>$2,000 for payments made in 2026</strong>, indexed for inflation after that — <strong>$2,100 for 2027</strong>. A client that pays you at least that much during the year must issue a Form 1099-NEC, but all your business income is taxable whether or not a 1099 arrives.</p>
+    </details>
+    <details>
+      <summary>What is the self-employment tax rate and Social Security wage base for 2026 and 2027?</summary>
+      <p>Self-employment tax is <strong>15.3%</strong> — 12.4% Social Security + 2.9% Medicare — applied to <strong>92.35%</strong> of net earnings from self-employment; you owe none if net earnings are under $400. The Social Security part applies only up to the wage base: <strong>$184,500 for 2026</strong> and <strong>$192,300 for 2027</strong>, reduced by W-2 wages already subject to Social Security tax. An Additional Medicare Tax of 0.9% applies above $200,000 single / $250,000 married filing jointly.</p>
+    </details>
+    <details>
+      <summary>How do I avoid the IRS underpayment penalty on estimated taxes?</summary>
+      <p>You avoid the penalty if the tax you owe after withholding is under $1,000, or if your withholding and timely estimated tax payments are at least the smaller of <strong>90% of this year's tax</strong> or <strong>100% of last year's tax</strong> — <strong>110%</strong> of last year's tax if last year's adjusted gross income was over $150,000 ($75,000 if married filing separately). If income is uneven during the year, use the annualized income installment method (Schedule AI) to lower an early installment.</p>
+    </details>
+    <details>
+      <summary>Can I send the invoice to a client without an account?</summary>
+      <p>Yes. <strong>Copy share link</strong> encodes the entire invoice into the page URL itself — anyone who opens the link sees the same invoice and the page pre-fills the form. Because the invoice data lives in the link, anyone with the URL can read it, so share it only with your client. Nothing is stored on any server.</p>
+    </details>
+    <details>
+      <summary>Is the tax reserve a substitute for a tax professional?</summary>
+      <p>No. It is an educational estimate of federal income tax and self-employment tax caused by one invoice. State and local tax, credits, itemized deductions, retirement contributions, self-employed health insurance, and the wage/UBIA and SSTB limits that apply to the QBI deduction above the Form 8995 threshold are not modeled. Confirm larger decisions with a qualified tax professional.</p>
+    </details>
+  </section>
+
+  <section id="sources" class="sources card infoSec">
+    <h2>Sources</h2>
+    <ul>
+      <li>IRS, Self-employment tax (Social Security and Medicare taxes) — 15.3% = 12.4% + 2.9%, 2026 wage base $184,500, Additional Medicare Tax thresholds; IRS Topic No. 554; 2026 Instructions for Schedule SE.</li>
+      <li>IRS, 2026 Schedule SE (Form 1040) — line 4a × 92.35%, line 7 $184,500, lines 8–12, line 13 half-SE-tax deduction.</li>
+      <li>Social Security Administration, Contribution and Benefit Base (2027: $192,300); SSA, Cost-of-Living Increase and Other Determinations for 2027, 91 FR 67380 (Oct. 26, 2026).</li>
+      <li>Rev. Proc. 2025-32 §4.01, §4.12, §4.14, §4.26 — 2026 brackets, standard deduction, QBI minimum deduction $400 / $1,000 and thresholds $201,750 / $403,500.</li>
+      <li>Rev. Proc. 2026-35 §3.01, §3.15, §3.28 — 2027 brackets, standard deduction, QBI minimum deduction $415 / $1,030 and thresholds $208,300 / $416,600.</li>
+      <li>IRS draft 2026 Form 8995 and instructions (Nov. 2026) — 20% QBI deduction, 20% taxable-income limit, line 16 minimum deduction for active QBI.</li>
+      <li>IRS, Instructions for Forms 1099-MISC and 1099-NEC (12/2026) — $2,000 threshold for 2026; 2027 draft Publication 1099 — $2,100 for 2027; OBBBA §70433.</li>
+      <li>IRS, 2026 Form 1040-ES — due Apr 15, Jun 15, Sep 15, 2026 and Jan 15, 2027; Publication 505 (2026) and Publication 509 (2027) for the 2027 schedule (Apr 15, Jun 15, Sep 15, 2027; Jan 18, 2028).</li>
+      <li>IRC §6654(d) and IRS estimated tax FAQ — 90% current-year / 100% or 110% prior-year safe harbor and the $1,000 threshold.</li>
+    </ul>
+    <p class="disclaimer">This tool provides general information and estimates for educational purposes only. It is not tax, legal or accounting advice. Freelance and small-business tax depends on facts this calculator does not see; confirm significant decisions with a qualified tax professional.</p>
+  </section>
+
+  <section class="more" aria-labelledby="moreTitle">
+    <h2 id="moreTitle">More free US tax calculators</h2>
+    <div class="moregrid">
+      <a href="https://looda0608-art.github.io/schedule-1a-w4/">✓ Schedule 1-A Deduction Stack + W-4 Payroll Translator</a>
+      <a href="https://looda0608-art.github.io/cliffmap/">📉 CliffMap — every 2026 federal tax cliff</a>
+      <a href="https://looda0608-art.github.io/salt-bunching/">🇺🇸 SALT + Charitable Bunching 2-Year Optimizer</a>
+      <a href="https://looda0608-art.github.io/qbi-bonus-depreciation/">↘ QBI × 100% Bonus Depreciation — Dec vs Jan</a>
+      <a href="https://looda0608-art.github.io/str-loophole/">🏠 US Short-Term Rental Tax Loophole Checker</a>
+      <a href="https://looda0608-art.github.io/aca-magi-cliff/">📉 ACA MAGI Calculator &amp; 400% FPL Cliff Checker</a>
+    </div>
+  </section>
+
+</main>
+
+    <!-- kmong-cta:start -->
+    <aside class="kmc" aria-label="크몽 실무 대행 안내">
+      <div class="kmc-in">
+        <span class="kmc-tag">Kmong · spreadsheet &amp; automation</span>
+        <p class="kmc-t">Want this as a spreadsheet, or a calculator of your own?</p>
+        <p class="kmc-d">Excel &amp; Google Sheets automation · from ₩15,000 · revisions included</p>
+      </div>
+      <div class="kmc-act">
+        <a class="kmc-btn" href="https://kmong.com/gig/916498" target="_blank" rel="noopener noreferrer">View on Kmong <span aria-hidden="true">→</span></a>
+        <a class="kmc-lnk" href="https://kmong.com/@%EC%83%9D%ED%99%9C%EC%9E%90%EB%8F%99%ED%99%94%EB%85%B8%ED%8A%B8" target="_blank" rel="noopener noreferrer">All services</a>
+      </div>
+    </aside>
+    <style>
+    .kmc{max-width:1240px;margin:26px auto 10px;padding:18px 20px;box-sizing:border-box;display:flex;gap:14px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#111c2e;border:1px solid #22304a;border-radius:16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Malgun Gothic",sans-serif;text-align:left}
+    .kmc-in{flex:1 1 300px;min-width:0;text-align:left}
+    .kmc-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;color:#7dd3fc;background:rgba(125,211,252,.12);border-radius:999px;padding:3px 9px;margin-bottom:8px}
+    .kmc-t{margin:0 0 5px;font-size:15px;font-weight:700;line-height:1.45;color:#f1f5f9;letter-spacing:-.01em;text-align:left}
+    .kmc-d{margin:0;font-size:12.8px;line-height:1.6;color:#94a3b8;text-align:left}
+    .kmc-act{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+    .kmc-btn{display:inline-block;background:#f8fafc;color:#0b1220;text-decoration:none;font-size:13.5px;font-weight:700;padding:11px 16px;border-radius:10px;white-space:nowrap;transition:opacity .15s}
+    .kmc-btn:hover{opacity:.85}
+    .kmc-lnk{font-size:12.5px;color:#94a3b8;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+  
+    @media (max-width:560px){.kmc{padding:16px;margin:22px auto 8px}.kmc-t{font-size:14.2px}.kmc-act{width:100%}.kmc-btn{flex:1 1 auto;text-align:center}}
+    </style>
+    <!-- kmong-cta:end -->
+<footer class="site">
+  <div class="wrap">
+    <p>Free Invoice Generator + Quarterly Tax Reserve · 2026–2027 rules · No sign-up, nothing uploaded.</p>
+    <p><a href="https://looda0608-art.github.io/">All web tools</a> · <a href="https://looda0608-art.github.io/about.html">About</a> · <a href="https://looda0608-art.github.io/privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="engine.js?v=20261216192918"></script>
+<script src="app.js?v=20261216192918"></script>
+</body>
+</html>
