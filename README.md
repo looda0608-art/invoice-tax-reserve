@@ -2,7 +2,7 @@
 
 A free, no-sign-up, no-watermark invoice generator that runs entirely in the browser, with a live federal tax reserve panel. Edit the printable invoice, save history in `localStorage`, share the invoice via a link encoded in the URL, download a PNG summary card — and see the federal income tax + self-employment tax this invoice causes, with the 1040-ES due date it belongs to.
 
-Live: https://looda0608-art.github.io/invoice-tax-reserve/
+Live: https://loodatools.com/invoice-tax-reserve/
 
 Verified figures (IRS/SSA, 2026-12-16):
 - SE tax 15.3% = 12.4% Social Security + 2.9% Medicare on 92.35% of net earnings; no SE tax under $400; Additional Medicare 0.9% over $200,000 single / $250,000 MFJ.

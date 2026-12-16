@@ -418,7 +418,7 @@
     wrapLines(ctx, 'Reserve = extra federal tax this invoice causes (with vs. without its net profit), given W-2 wages ' + fmt00safe(tax.wages) + ' and other business profit ' + fmt00safe(tax.otherBizProfit) + '. No state tax, credits or itemized deductions. QBI simplified; above Form 8995 threshold the real §199A limits may raise the tax.', 56, 476, 1088, 24);
     ctx.fillText('1099-NEC threshold: $2,000 (2026) / $2,100 (2027) · not tax advice', 56, 590);
     ctx.fillStyle = '#4fd1c5'; ctx.font = '700 19px Arial, sans-serif';
-    ctx.fillText('looda0608-art.github.io/invoice-tax-reserve/', 56, 640);
+    ctx.fillText('loodatools.com/invoice-tax-reserve/', 56, 640);
     return cv;
   }
   function fmt00safe(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
