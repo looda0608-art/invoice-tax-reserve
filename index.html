@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Invoice Generator + Quarterly Tax Reserve (1040-ES) — No Sign-Up, No Watermark (2026–2027)</title>
-<meta name="description" content="Free browser-only invoice generator: no sign-up, no watermark, no limits. Print or save a clean PDF invoice, keep an invoice history in your browser, share a link — and see the federal income tax + self-employment tax to set aside from each invoice, with 1040-ES deadlines and the 2026–2027 1099-NEC threshold ($2,000 / $2,100).">
+<title>Free Invoice Generator + Quarterly Tax Set-Aside Calculator 2026 (No Signup) — 1040-ES</title>
+<meta name="description" content="How much of this invoice should I set aside for taxes? Free browser-only invoice generator: no sign-up, no watermark, no limits. Print or save a clean PDF invoice, keep an invoice history in your browser, share a link — and see the federal income tax + self-employment tax to set aside from each invoice, with 1040-ES due dates.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://loodatools.com/invoice-tax-reserve/">
 <meta name="theme-color" content="#070d17">
 <meta name="author" content="Invoice + Tax Reserve">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Free Invoice Generator + Quarterly Tax Reserve">
-<meta property="og:title" content="Free Invoice Generator + Quarterly Tax Reserve (1040-ES) — 2026–2027">
+<meta property="og:title" content="Free Invoice Generator + Quarterly Tax Set-Aside Calculator 2026 (No Signup)">
 <meta property="og:description" content="No sign-up, no watermark, no limits. Make a printable invoice in the browser and see the exact federal income tax + self-employment tax to set aside for it — with 1040-ES due dates.">
 <meta property="og:url" content="https://loodatools.com/invoice-tax-reserve/">
 <meta property="og:locale" content="en_US">
@@ -42,7 +42,11 @@
       "isAccessibleForFree": true,
       "datePublished": "2026-12-16",
       "dateModified": "2026-12-16",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
       "featureList": [
         "Free printable / PDF invoice with no watermark, no sign-up and no invoice-count limit",
         "Invoice history saved in browser localStorage (load, mark paid, delete)",
@@ -56,8 +60,18 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Web tools", "item": "https://loodatools.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Free Invoice Generator + Quarterly Tax Reserve", "item": "https://loodatools.com/invoice-tax-reserve/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Web tools",
+          "item": "https://loodatools.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free Invoice Generator + Quarterly Tax Reserve",
+          "item": "https://loodatools.com/invoice-tax-reserve/"
+        }
       ]
     },
     {
@@ -66,42 +80,74 @@
         {
           "@type": "Question",
           "name": "Is this invoice generator really free — no sign-up, no watermark, no limits?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The generator runs entirely in your browser. There is no account, no email, no watermark, no invoice-count limit and no upload — your invoice text never leaves your device. Saved invoices are kept in this browser's localStorage, and Print / Save PDF uses your browser's own print-to-PDF." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The generator runs entirely in your browser. There is no account, no email, no watermark, no invoice-count limit and no upload — your invoice text never leaves your device. Saved invoices stay in this browser's localStorage, and Print / Save PDF uses your browser's own print-to-PDF."
+          }
         },
         {
           "@type": "Question",
           "name": "How is the quarterly tax reserve for an invoice calculated?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It is the extra federal tax this invoice causes. The tool compares your total federal tax with and without the invoice's net profit (subtotal excluding any sales tax collected, minus business expenses you enter), given your other income. It includes federal income tax under the 2026 or 2027 brackets and standard deduction, self-employment tax (12.4% Social Security up to the wage base left after W-2 wages, 2.9% Medicare, and 0.9% Additional Medicare over $200,000 single / $250,000 married filing jointly), the deduction for one-half of SE tax and a simplified 20% QBI deduction." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the extra federal tax this invoice causes. The panel compares your total federal tax with and without the invoice's net profit (subtotal excluding sales tax collected, minus business expenses you enter), given your other income. It includes federal income tax under the 2026 or 2027 brackets and standard deduction, self-employment tax (12.4% Social Security up to the wage base left after W-2 wages, 2.9% Medicare, 0.9% Additional Medicare over $200,000 single / $250,000 MFJ), the half-SE-tax deduction and a simplified 20% QBI deduction."
+          }
         },
         {
           "@type": "Question",
           "name": "When are 2026 and 2027 estimated tax (1040-ES) payments due?",
-          "acceptedAnswer": { "@type": "Answer", "text": "For the 2026 tax year: April 15, June 15 and September 15, 2026, and January 15, 2027. For 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day). Each payment covers the period in which the income was earned: January 1–March 31 → April 15; April 1–May 31 → June 15; June 1–August 31 → September 15; September 1–December 31 → January 15 of the next year. The fourth payment can be skipped if you file the return by January 31 and pay the balance." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For the 2026 tax year: April 15, June 15 and September 15, 2026, and January 15, 2027. For 2027: April 15, June 15 and September 15, 2027, and January 18, 2028 (January 15, 2028 is a Saturday and January 17 is Martin Luther King Jr. Day). Each payment covers the period in which the income was earned: Jan 1–Mar 31 → Apr 15; Apr 1–May 31 → Jun 15; Jun 1–Aug 31 → Sep 15; Sep 1–Dec 31 → Jan 15 of the next year. You can skip the January payment if you file the return by January 31 and pay the balance."
+          }
         },
         {
           "@type": "Question",
           "name": "What is the 1099-NEC reporting threshold for 2026 and 2027?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The One Big Beautiful Bill Act raised the Form 1099-NEC and 1099-MISC reporting threshold from $600 to $2,000 for payments made in 2026, adjusted for inflation after that. For payments made in 2027 the threshold is $2,100. A client that pays you at least that much during the year must issue a Form 1099-NEC — but all your business income is taxable whether or not a 1099 arrives." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The One Big Beautiful Bill Act raised the Form 1099-NEC and 1099-MISC reporting threshold from $600 to $2,000 for payments made in 2026, indexed for inflation after that — $2,100 for 2027. A client that pays you at least that much during the year must issue a Form 1099-NEC, but all your business income is taxable whether or not a 1099 arrives."
+          }
         },
         {
           "@type": "Question",
           "name": "What is the self-employment tax rate and Social Security wage base for 2026 and 2027?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Self-employment tax is 15.3% — 12.4% Social Security plus 2.9% Medicare — applied to 92.35% of net earnings from self-employment; you owe none if net earnings are under $400. The Social Security part applies only up to the wage base: $184,500 for 2026 and $192,300 for 2027, reduced by wages already subject to Social Security tax. An Additional Medicare Tax of 0.9% applies above $200,000 single / $250,000 married filing jointly." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Self-employment tax is 15.3% — 12.4% Social Security + 2.9% Medicare — applied to 92.35% of net earnings from self-employment; you owe none if net earnings are under $400. The Social Security part applies only up to the wage base: $184,500 for 2026 and $192,300 for 2027, reduced by W-2 wages already subject to Social Security tax. An Additional Medicare Tax of 0.9% applies above $200,000 single / $250,000 married filing jointly."
+          }
         },
         {
           "@type": "Question",
           "name": "How do I avoid the IRS underpayment penalty on estimated taxes?",
-          "acceptedAnswer": { "@type": "Answer", "text": "You avoid the penalty if the tax you owe after withholding is under $1,000, or if your withholding and timely estimated tax payments are at least the smaller of 90% of this year's tax or 100% of last year's tax — 110% of last year's tax if last year's adjusted gross income was over $150,000 ($75,000 if married filing separately). If income is uneven during the year, use the annualized income installment method (Schedule AI) to lower an early installment." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You avoid the penalty if the tax you owe after withholding is under $1,000, or if your withholding and timely estimated tax payments are at least the smaller of 90% of this year's tax or 100% of last year's tax — 110% of last year's tax if last year's adjusted gross income was over $150,000 ($75,000 if married filing separately). If income is uneven during the year, use the annualized income installment method (Schedule AI) to lower an early installment."
+          }
         },
         {
           "@type": "Question",
           "name": "Can I send the invoice to a client without an account?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Copy share link encodes the entire invoice into the page URL itself. Anyone who opens the link sees the same invoice, and the shared page pre-fills the form. Because the invoice data lives in the link, the link is accessible to anyone who has the URL — share it only with your client. Nothing is stored on any server." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Copy share link encodes the entire invoice into the page URL itself — anyone who opens the link sees the same invoice and the page pre-fills the form. Because the invoice data lives in the link, anyone with the URL can read it, so share it only with your client. Nothing is stored on any server."
+          }
         },
         {
           "@type": "Question",
           "name": "Is the tax reserve a substitute for a tax professional?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. The reserve is an educational estimate of federal income tax and self-employment tax caused by one invoice. State tax, local tax, credits, deductions other than the standard deduction, retirement contributions, self-employed health insurance, and the wage/UBIA and SSTB limits that apply to the QBI deduction above the Form 8995 threshold are not modeled. Confirm larger decisions with a qualified tax professional." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is an educational estimate of federal income tax and self-employment tax caused by one invoice. State and local tax, credits, itemized deductions, retirement contributions, self-employed health insurance, and the wage/UBIA and SSTB limits that apply to the QBI deduction above the Form 8995 threshold are not modeled. Confirm larger decisions with a qualified tax professional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much of this invoice should I set aside for taxes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tool computes the extra federal tax this invoice causes — federal income tax under the 2026 or 2027 brackets plus self-employment tax, adjusted for your other income — and shows that amount as the quarterly tax reserve to set aside from the invoice. It is an estimate of federal tax only; state and local tax are not included."
+          }
         }
       ]
     }
@@ -371,7 +417,10 @@ San Francisco, CA 94105</textarea>
       <summary>Is the tax reserve a substitute for a tax professional?</summary>
       <p>No. It is an educational estimate of federal income tax and self-employment tax caused by one invoice. State and local tax, credits, itemized deductions, retirement contributions, self-employed health insurance, and the wage/UBIA and SSTB limits that apply to the QBI deduction above the Form 8995 threshold are not modeled. Confirm larger decisions with a qualified tax professional.</p>
     </details>
-  </section>
+  <details><summary>How much of this invoice should I set aside for taxes?</summary>
+    <p>The tool computes the extra federal tax this invoice causes — federal income tax under the 2026 or 2027 brackets plus self-employment tax, adjusted for your other income — and shows that amount as the quarterly tax reserve to set aside from the invoice. It is an estimate of federal tax only; state and local tax are not included.</p>
+  </details>
+</section>
 
   <section id="sources" class="sources card infoSec">
     <h2>Sources</h2>
